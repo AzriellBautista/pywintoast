@@ -1,0 +1,14 @@
+[project]
+name = "pywintoast"
+version = "0.1.0"
+description = "pywintoast is a lightweight Python module for creating native Windows toast notifications."
+readme = "README.md"
+authors = [
+    { name = "AzriellBautista", email = "63571795+AzriellBautista@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.6,<0.10.0"]
+build-backend = "uv_build"
